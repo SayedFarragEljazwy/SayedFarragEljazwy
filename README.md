@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Sayed%20Farrag&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst&descSize=22&descAlignY=58" width="100%" alt="Sayed Farrag Sayed, Data Analyst" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Eng.%20Sayed%20Farrag%20Sayed&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst&descSize=22&descAlignY=58" width="100%" alt="Eng. Sayed Farrag Sayed, Data Analyst" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B9CD9&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+clear+decisions;Power+BI+%7C+SQL+%7C+Excel+%7C+Python;Data+Cleaning+%26+Database+Design" alt="Turning raw data into clear decisions" />
 
